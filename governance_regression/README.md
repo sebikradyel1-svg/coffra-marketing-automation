@@ -3,8 +3,8 @@
 > **EXPERIMENT.** Not part of the live pipeline. Nothing in
 > `src/lead_intelligence/` was modified.
 >
-> **Status: no results yet.** The code is tested offline. The API runs and the
-> human label review below are still to be done.
+> **Status: no results yet.** The labels were reviewed on 2026-12-29, before the
+> full runs. The full API runs are still to be done.
 
 ## Why
 

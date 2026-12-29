@@ -107,6 +107,7 @@ The Governance Reviewer is **calibrated, not just built**: it was measured again
 - [Case study PDF](case_study/P7_Coffra_Lead_Intelligence_Case_Study.pdf) — architecture, rigor and limitations, calibration methodology, skills demonstrated
 - [`src/lead_intelligence/`](src/lead_intelligence/) — agents, RAG index, scoring tool, and pipeline code
 - [`governance_calibration/`](governance_calibration/) — labeled test set, eval harness, and per-draft results
+- [`governance_regression/`](governance_regression/) — experiment, results pending: held-out drafts, a prompt regression gate, and cost/latency metering for the reviewer
 - [`n8n-demo/`](n8n-demo/) — the HOT-lead notification step rebuilt natively in n8n (Webhook → conditional routing → Slack alert), a side-by-side demo of code-first vs low-code orchestration for the same pipeline stage
 
 ---

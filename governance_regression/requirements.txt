@@ -1,0 +1,2 @@
+# Test dependency only. The rest comes from the repo-root requirements.txt.
+pytest==9.1.1

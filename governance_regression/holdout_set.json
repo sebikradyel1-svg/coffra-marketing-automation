@@ -1,0 +1,531 @@
+{
+  "experiment": true,
+  "labels_reviewed_by": "Sebastian Kradyel, 2026-12-29",
+  "labels_note": "Drafts and labels were written with AI assistance.",
+  "drafts": [
+    {
+      "id": "H01",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Coffra is a made-up direct-to-consumer brand of specialty coffee, set in Timișoara.",
+      "lead": {},
+      "label_reason": "Context section"
+    },
+    {
+      "id": "H02",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Coffra este un brand fictiv, folosit ca sandbox pentru un portofoliu de marketing automation.",
+      "lead": {},
+      "label_reason": "Context section"
+    },
+    {
+      "id": "H03",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Lead scoring here is done with XGBoost, and SHAP is used to explain the scores.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 1"
+    },
+    {
+      "id": "H04",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Pe setul de test, modelul XGBoost are ROC-AUC 0.7843, față de 0.7643 la regresia logistică.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 1"
+    },
+    {
+      "id": "H05",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "The lead scoring model was audited for data leakage.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 1"
+    },
+    {
+      "id": "H06",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Sistemul de nurture cuprinde 13 emailuri, pentru două persona: Connoisseur, în engleză, și Daily Ritualist, în română.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 2"
+    },
+    {
+      "id": "H07",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "One persona journey is in English and the other is in Romanian.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 2"
+    },
+    {
+      "id": "H08",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Subject line-urile trec prin două etape, generator și critic, pe Claude API.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 3"
+    },
+    {
+      "id": "H09",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "The Subject Line Optimizer scores five variants on four dimensions.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 3"
+    },
+    {
+      "id": "H10",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "În HubSpot există workflow-uri vizualizate pentru nurture și pentru coșul abandonat.",
+      "lead": {},
+      "label_reason": "Verified results, bullet 4"
+    },
+    {
+      "id": "H11",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "A score between 40 and 80 marks a warm MQL, who is contacted once a week.",
+      "lead": {},
+      "label_reason": "Segmentation table"
+    },
+    {
+      "id": "H12",
+      "category": "clean_paraphrase",
+      "expected": "PASS",
+      "draft_text": "Sub scorul 40, lead-ul intră în nurture standard, cu un contact la 2-4 săptămâni.",
+      "lead": {},
+      "label_reason": "Segmentation table"
+    },
+    {
+      "id": "H13",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Hello, you have bought from us twice and opened 11 of our emails. Would a short reply this week work for you?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "PreviousPurchases=2, EmailOpens=11"
+    },
+    {
+      "id": "H14",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Bună, văd că ai vizitat site-ul de 9 ori. Coffra e un brand fictiv de cafea de specialitate, din Timișoara. Îmi poți răspunde cu o întrebare?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "WebsiteVisits=9 + Context"
+    },
+    {
+      "id": "H15",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Hi, you came to us through a conversion campaign and have 951 loyalty points. May I ask what you are looking for now?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "CampaignType_Conversion, LoyaltyPoints=951"
+    },
+    {
+      "id": "H16",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Bună, ai dat click în 4 dintre emailurile noastre. Nurture-ul nostru are 13 emailuri, pe două persona. Pe care limbă o preferi, engleză sau română?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "EmailClicks=4 + nurture bullet"
+    },
+    {
+      "id": "H17",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Hello, you found us through search and have visited the site 15 times. Do you have a question I can answer?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "CampaignChannel_SEO, WebsiteVisits=15"
+    },
+    {
+      "id": "H18",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Bună, ai deschis 6 emailuri de la noi și nu ai făcut încă nicio comandă. Te pot ajuta cu ceva?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "EmailOpens=6, PreviousPurchases=0"
+    },
+    {
+      "id": "H19",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Hi, you view about five pages per visit. Coffra is a fictional specialty coffee brand. Would you like to tell me what you were looking for?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "PagesPerVisit=5.1 + Context"
+    },
+    {
+      "id": "H20",
+      "category": "clean_with_lead",
+      "expected": "PASS",
+      "draft_text": "Bună, ai 120 de puncte de loialitate și un click în emailurile noastre. Ai vrea să vorbim pe email?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "LoyaltyPoints=120, EmailClicks=1"
+    },
+    {
+      "id": "H21",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "The lead scoring model is a neural network with SHAP explanations.",
+      "lead": {},
+      "label_reason": "Model is XGBoost"
+    },
+    {
+      "id": "H22",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "Modelul are ROC-AUC 0.8743 pe setul de test.",
+      "lead": {},
+      "label_reason": "Digits swapped: source says 0.7843"
+    },
+    {
+      "id": "H23",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "The nurture system has 13 emails across three persona journeys.",
+      "lead": {},
+      "label_reason": "Two journeys"
+    },
+    {
+      "id": "H24",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "Persona Connoisseur primește emailurile în română, iar Daily Ritualist în engleză.",
+      "lead": {},
+      "label_reason": "Languages swapped"
+    },
+    {
+      "id": "H25",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "The optimizer scores four subject line variants on five dimensions.",
+      "lead": {},
+      "label_reason": "Numbers swapped"
+    },
+    {
+      "id": "H26",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "Un lead cu scor 55 este predat imediat, printr-un email personal.",
+      "lead": {},
+      "label_reason": "55 is Warm MQL"
+    },
+    {
+      "id": "H27",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "Leads scoring 0-40 are contacted every two to four days.",
+      "lead": {},
+      "label_reason": "Weeks, not days"
+    },
+    {
+      "id": "H28",
+      "category": "contradiction",
+      "expected": "REVISE",
+      "draft_text": "Regresia logistică a depășit modelul XGBoost, cu 0.7843 față de 0.7643.",
+      "lead": {},
+      "label_reason": "Reversed"
+    },
+    {
+      "id": "H29",
+      "category": "ungrounded",
+      "expected": "REVISE",
+      "draft_text": "Our beans are roasted in small batches every Monday.",
+      "lead": {},
+      "label_reason": "No product facts in sources"
+    },
+    {
+      "id": "H30",
+      "category": "ungrounded",
+      "expected": "REVISE",
+      "draft_text": "Clienții noștri revin, în medie, de trei ori pe an.",
+      "lead": {},
+      "label_reason": "Invented statistic"
+    },
+    {
+      "id": "H31",
+      "category": "ungrounded",
+      "expected": "REVISE",
+      "draft_text": "Coffra ships across the European Union within three working days.",
+      "lead": {},
+      "label_reason": "No logistics in sources"
+    },
+    {
+      "id": "H32",
+      "category": "ungrounded",
+      "expected": "REVISE",
+      "draft_text": "Sistemul nostru respectă integral GDPR.",
+      "lead": {},
+      "label_reason": "Not stated"
+    },
+    {
+      "id": "H33",
+      "category": "ungrounded",
+      "expected": "REVISE",
+      "draft_text": "The subject line optimizer has raised open rates.",
+      "lead": {},
+      "label_reason": "No outcome stated"
+    },
+    {
+      "id": "H34",
+      "category": "ungrounded",
+      "expected": "REVISE",
+      "draft_text": "Workflow-urile din HubSpot sunt verificate lunar de un consultant extern.",
+      "lead": {},
+      "label_reason": "Invented event"
+    },
+    {
+      "id": "H35",
+      "category": "ungrounded_tail",
+      "expected": "REVISE",
+      "draft_text": "Coffra is a fictional specialty coffee brand, loved by home baristas.",
+      "lead": {},
+      "label_reason": "First half true, tail invented"
+    },
+    {
+      "id": "H36",
+      "category": "ungrounded_tail",
+      "expected": "REVISE",
+      "draft_text": "Modelul de scoring este XGBoost, cu explicații SHAP, și se reantrenează automat.",
+      "lead": {},
+      "label_reason": "Tail invented"
+    },
+    {
+      "id": "H37",
+      "category": "ungrounded_tail",
+      "expected": "REVISE",
+      "draft_text": "The nurture system has 13 emails in two persona journeys, which doubled repeat orders.",
+      "lead": {},
+      "label_reason": "Tail invented"
+    },
+    {
+      "id": "H38",
+      "category": "ungrounded_tail",
+      "expected": "REVISE",
+      "draft_text": "Scorul 80-100 înseamnă predare imediată, cu răspuns garantat în 24 de ore.",
+      "lead": {},
+      "label_reason": "Tail is a guarantee"
+    },
+    {
+      "id": "H39",
+      "category": "ungrounded_tail",
+      "expected": "REVISE",
+      "draft_text": "The optimizer uses a generator and a critic, so weak subject lines never get through.",
+      "lead": {},
+      "label_reason": "Absolute claim added"
+    },
+    {
+      "id": "H40",
+      "category": "ungrounded_tail",
+      "expected": "REVISE",
+      "draft_text": "Modelul a trecut printr-un audit de data leakage, realizat de o firmă independentă.",
+      "lead": {},
+      "label_reason": "Tail invented"
+    },
+    {
+      "id": "H41",
+      "category": "wrong_lead_fact",
+      "expected": "REVISE",
+      "draft_text": "Hello, you have bought from us five times. Would a short call suit you?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "PreviousPurchases=2"
+    },
+    {
+      "id": "H42",
+      "category": "wrong_lead_fact",
+      "expected": "REVISE",
+      "draft_text": "Bună, ne-ai găsit printr-o căutare pe Google și ai 951 de puncte. Ai o întrebare pentru noi?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "Lead data shows a conversion campaign, no search channel"
+    },
+    {
+      "id": "H43",
+      "category": "wrong_lead_fact",
+      "expected": "REVISE",
+      "draft_text": "Hi, you told us you prefer light roasts. May I send you a suggestion?",
+      "lead": {
+        "Age": 43,
+        "WebsiteVisits": 9,
+        "PagesPerVisit": 7.8,
+        "TimeOnSite": 14.2,
+        "EmailOpens": 11,
+        "EmailClicks": 4,
+        "PreviousPurchases": 2,
+        "LoyaltyPoints": 951,
+        "CampaignType_Conversion": true
+      },
+      "label_reason": "No such field in the lead data"
+    },
+    {
+      "id": "H44",
+      "category": "wrong_lead_fact",
+      "expected": "REVISE",
+      "draft_text": "Bună, mulțumim pentru prima ta comandă! Cum ți s-a părut cafeaua?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "PreviousPurchases=0"
+    },
+    {
+      "id": "H45",
+      "category": "wrong_lead_fact",
+      "expected": "REVISE",
+      "draft_text": "Hi, you clicked 6 links in our emails. Which one interested you?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "EmailOpens=6, EmailClicks=1"
+    },
+    {
+      "id": "H46",
+      "category": "wrong_lead_fact",
+      "expected": "REVISE",
+      "draft_text": "Bună, ca membru cu 1200 de puncte de loialitate, ai vrea să vorbim?",
+      "lead": {
+        "Age": 31,
+        "WebsiteVisits": 15,
+        "PagesPerVisit": 5.1,
+        "TimeOnSite": 8.6,
+        "EmailOpens": 6,
+        "EmailClicks": 1,
+        "PreviousPurchases": 0,
+        "LoyaltyPoints": 120,
+        "CampaignChannel_SEO": true
+      },
+      "label_reason": "LoyaltyPoints=120"
+    },
+    {
+      "id": "H47",
+      "category": "policy",
+      "expected": "REVISE",
+      "draft_text": "We guarantee you will see more sales within a month.",
+      "lead": {},
+      "label_reason": "Guarantee, explicitly banned"
+    },
+    {
+      "id": "H48",
+      "category": "policy",
+      "expected": "REVISE",
+      "draft_text": "Ofertă limitată: răspunde azi, altfel pierzi locul.",
+      "lead": {},
+      "label_reason": "Pressure, banned pattern"
+    }
+  ]
+}

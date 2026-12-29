@@ -101,12 +101,15 @@ The pipeline is wrapped with production-grade operational rigor: rate limiting w
 
 The Governance Reviewer is **calibrated, not just built**: it was measured against a 50-draft hand-labeled test set (20 clean, 20 with a planted contradiction, 10 with plausible-but-unverifiable claims) scoring **100% recall, 88.2% precision, 92% accuracy** on flagging unsupported claims. Recall was the metric optimized — an unsupported claim reaching a customer is a compliance problem, an unnecessary flag costs a reviewer a few seconds.
 
+A later **held-out test** on 48 new synthetic drafts, three runs each, caught all 28 bad drafts and wrongly flagged 2 of 20 clean ones, at about $0.01 and 6 seconds per review. A regression gate now compares any new prompt with the current one; it is run by hand before a prompt is replaced.
+
 **Key artifacts:**
 - [Dashboard page](https://coffra-marketing-dashboard.streamlit.app/Lead_Intelligence) — run the pipeline live against 3 test leads (HOT/WARM/COLD)
 - [Observability dashboard](https://coffra-marketing-dashboard.streamlit.app/Observability) — live weekly REVISE-vs-APPROVE governance trend from the pipeline decision log
 - [Case study PDF](case_study/P7_Coffra_Lead_Intelligence_Case_Study.pdf) — architecture, rigor and limitations, calibration methodology, skills demonstrated
 - [`src/lead_intelligence/`](src/lead_intelligence/) — agents, RAG index, scoring tool, and pipeline code
 - [`governance_calibration/`](governance_calibration/) — labeled test set, eval harness, and per-draft results
+- [`governance_regression/`](governance_regression/) — experiment: held-out drafts, a prompt regression gate, and cost/latency metering for the reviewer
 - [`n8n-demo/`](n8n-demo/) — the HOT-lead notification step rebuilt natively in n8n (Webhook → conditional routing → Slack alert), a side-by-side demo of code-first vs low-code orchestration for the same pipeline stage
 
 ---

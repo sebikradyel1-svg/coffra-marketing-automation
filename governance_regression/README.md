@@ -3,15 +3,40 @@
 > **EXPERIMENT.** Not part of the live pipeline. Nothing in
 > `src/lead_intelligence/` was modified.
 >
-> **Status: no results yet.** The labels were reviewed on 2026-12-29, before the
-> full runs. The full API runs are still to be done.
+> **Status:** first full run on 2026-12-29. The labels were human-reviewed before
+> the full runs. The live prompt was kept.
+
+## Results (2026-12-29, claude-sonnet-5, 3 runs per draft)
+
+| | Live prompt | Candidate prompt |
+|---|---|---|
+| Bad drafts caught | 28/28 (95% interval 88% to 100%) | 28/28 (88% to 100%) |
+| Clean drafts flagged by mistake | 2/20 (3% to 30%) | 1/20 (1% to 24%) |
+| Median time per review | 6.1 s | 5.4 s |
+| Mean cost per review | $0.0104 | $0.0104 |
+
+No run crashed. `gate.py` passed: the candidate missed nothing the live prompt caught.
+
+**This does not show that the candidate is better.** The two differ by one draft out
+of 20, which is within noise. The live prompt stays in place.
+
+What the saved reasoning says about the two false alarms:
+
+- **H13** (live prompt, 2 of 3 runs): the reviewer rejected true facts about the lead
+  ("you have bought from us twice") because they are not in the *brand* sources. The
+  candidate's step 2 addresses exactly this, and H13 passed all three runs with it.
+  The other seven clean drafts with lead data show the live prompt usually gets this right.
+- **H19** (both prompts, 1 and 2 of 3 runs): every claim was marked as supported. The
+  flag was about compliance: telling a prospect that the brand is fictional. That is a
+  reasonable objection and a side effect of the sandbox, not a grounding error. The
+  label was fixed before the run and was not changed, so it counts as a false alarm.
 
 ## Why
 
 [`governance_calibration/`](../governance_calibration/) measured the reviewer at
 100% recall and 88.2% precision. Behind those numbers are 30 bad drafts, all
 caught, and 20 clean drafts, **4 of them flagged by mistake (20%)**. Three limits
-remain:
+motivated this experiment:
 
 1. The test set was revised after looking at the agent's output (v1 to v3), so
    those are calibration numbers, not held-out numbers.
